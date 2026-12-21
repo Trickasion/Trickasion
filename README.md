@@ -69,9 +69,12 @@ Firmalar ve kişiler için özel olarak tasarlayıp geliştirdiğim siteler.
 
 | Site | Açıklama |
 |---|---|
-| **[FKB Dekorasyon](https://github.com/Trickasion/fkb-web)** | İzmir'de tadilat, iç mimari ve peyzaj firması için kurumsal site: proje galerisi, önce/sonra karşılaştırma, teklif sihirbazı (Next.js, Sanity CMS, GSAP) |
-| **İDA Trafik** | Trafik firması için kurumsal tanıtım sitesi |
-| **Yavuz Selim Özpar** | Animasyonlu e-ticaret sitesi; mobilde hızlı açılması için performans optimizasyonu yapıldı |
+| **[İDA Trafik](https://ida-website-kappa.vercel.app)** | Endüstriyel işaretleme ve zemin çözümleri firması: fabrika ve İSG işaretleme, otopark uygulamaları, hizmet kataloğu ve teklif formu |
+| **[Yavuz Selim Özpar](https://yavuz-selim-ozpar.vercel.app)** | Trafik levha ve yol çizgi firması için animasyonlu e-ticaret sitesi; mobilde hızlı açılması için performans optimizasyonu |
+| **[FKB Dekorasyon](https://fkb-web-gilt.vercel.app)** | İzmir'de tadilat, iç mimari ve peyzaj firması: proje galerisi, önce/sonra karşılaştırma, teklif sihirbazı ([kaynak kod](https://github.com/Trickasion/fkb-web)) |
+| **[Eryılmaz Mimarlık](https://eryilmaz-mimarlik.vercel.app)** | Ayvalık'ta mimarlık ve restorasyon ofisi için kurumsal site |
+
+<sub>Tüm siteler Vercel üzerinde yayında.</sub>
 
 ---
 
@@ -86,6 +89,7 @@ Firmalar ve kişiler için özel olarak tasarlayıp geliştirdiğim siteler.
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
