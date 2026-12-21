@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0b1f3a,100:16365c&height=150&section=header&text=Sonat%20Tan&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=İnşaat%20Mühendisi%20·%20Yazılım%20Geliştirici%20·%20Tan%20Yazılım&descSize=17&descAlignY=70&descColor=d6e4f5" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f3a,50:12345e,100:1d4e80&height=180&section=header&text=Sonat%20Tan&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=İnşaat%20Mühendisi%20·%20Yazılım%20Geliştirici%20·%20Tan%20Yazılım&descSize=17&descAlignY=58&descColor=d6e4f5" width="100%" />
 
 **Mühendislik ve inşaat sektörü için yazılım geliştiriyorum.**
 
@@ -80,3 +80,5 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4e80,50:12345e,100:0b1f3a&height=100&section=footer" width="100%" />
