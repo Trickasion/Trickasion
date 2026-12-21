@@ -60,7 +60,18 @@
 | **Müzik analiz programı** | Şarkıları analiz edip tab çıkaran program |
 | **[Kişisel finans uygulaması](https://github.com/Trickasion/Financial-managment-app)** | Banka ve yatırım hesaplarını tek yerde izleme |
 | **[Satranç botu](https://github.com/Trickasion/AUTOMATICAL-CHESS-BOT)** | Ekrandaki tahtayı görüntü işlemeyle okuyup kendi Minimax motoruyla hamle önerir |
-| **[FKB Dekorasyon web sitesi](https://github.com/Trickasion/fkb-web)** | Next.js ve Sanity CMS ile kurumsal tanıtım sitesi |
+
+---
+
+### Web siteleri
+
+Firmalar ve kişiler için özel olarak tasarlayıp geliştirdiğim siteler.
+
+| Site | Açıklama |
+|---|---|
+| **[FKB Dekorasyon](https://github.com/Trickasion/fkb-web)** | İzmir'de tadilat, iç mimari ve peyzaj firması için kurumsal site: proje galerisi, önce/sonra karşılaştırma, teklif sihirbazı (Next.js, Sanity CMS, GSAP) |
+| **İDA Trafik** | Trafik firması için kurumsal tanıtım sitesi |
+| **Yavuz Selim Özpar** | Animasyonlu e-ticaret sitesi; mobilde hızlı açılması için performans optimizasyonu yapıldı |
 
 ---
 
