@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00b4db&height=170&section=header&text=Sonat%20Tan&fontSize=46&fontColor=ffffff&desc=İnşaat%20Mühendisi%20·%20Yazılım%20Geliştirici%20·%20Tan%20Yazılım&descSize=16&descAlignY=72&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0b1f3a,100:16365c&height=150&section=header&text=Sonat%20Tan&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=İnşaat%20Mühendisi%20·%20Yazılım%20Geliştirici%20·%20Tan%20Yazılım&descSize=17&descAlignY=70&descColor=d6e4f5" width="100%" />
 
 **Mühendislik ve inşaat sektörü için yazılım geliştiriyorum.**
 
 [![Web](https://img.shields.io/badge/tanihale.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tanihale.com)
+[![MasrafTAN](https://img.shields.io/badge/masraftan.com-F57C00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://masraftan.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sonat-tan-637a52210)
 [![E-posta](https://img.shields.io/badge/sonattan@masraftan.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sonattan@masraftan.com)
 
@@ -26,7 +27,7 @@
 | | Ürün | Ne yapar | Durum |
 |:-:|---|---|:-:|
 | 📑 | **[Tan İhale](https://tanihale.com)** | Kamu ihaleleri için ihale ve hakediş platformu: yaklaşık maliyet, sınır değer tahmini, teknik değer puanlama, hakediş ve fiyat farkı, resmî birim fiyatlarla otomatik karşılaştırma, yurt dışı ihale modülü | ![Canlı](https://img.shields.io/badge/canlı-2ea44f?style=flat-square) |
-| 💳 | **MasrafTAN** | Kurumsal masraf ve fiş yönetimi: çoklu şirket, role göre onay akışı, OCR ile fiş okuma, kart ekstresi eşleştirme | ![Test](https://img.shields.io/badge/Android_kapalı_test-f0ad4e?style=flat-square) |
+| 💳 | **[MasrafTAN](https://masraftan.com)** | Kurumsal masraf ve fiş yönetimi: çoklu şirket, role göre onay akışı, OCR ile fiş okuma, kart ekstresi eşleştirme | ![Test](https://img.shields.io/badge/Android_kapalı_test-f0ad4e?style=flat-square) |
 | 🦺 | **TanTakip** | Şantiye ve taşeron takibi: iş ilerlemesi, revizyon uyarıları, eksik rapor bildirimleri | ![Canlı](https://img.shields.io/badge/canlı-2ea44f?style=flat-square) |
 | 🗺️ | **TanMaps** | Türkiye yol ağı harita ve çizim uygulaması: karayolu bölge ağlarını KMZ/GeoJSON olarak üretir, hız sınırlarını dikkate alan yol tarifi verir | ![Geliştiriliyor](https://img.shields.io/badge/geliştiriliyor-0366d6?style=flat-square) |
 
@@ -79,9 +80,3 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4db,50:2c5364,100:0f2027&height=100&section=footer" width="100%" />
-
-</div>
