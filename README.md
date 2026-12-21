@@ -13,58 +13,58 @@
 
 ---
 
-### 👷 Hakkımda
+### Hakkımda
 
-- 🏗️ İnşaat mühendisiyim, sahada **şantiye şefliği** yaptım.
-- 💻 Yazılıma **14 yaşımda** başladım; sahadan bildiğim işleri yazılıma döküyorum.
-- 🏢 **Tan Yazılım** çatısı altında mühendislik yazılımları geliştiriyorum.
-- 🚀 Şu an **Rocket Up** girişimcilik programındayım.
+- İnşaat mühendisiyim, sahada **şantiye şefliği** yaptım.
+- Yazılıma **14 yaşımda** başladım; sahadan bildiğim işleri yazılıma döküyorum.
+- **Tan Yazılım** çatısı altında mühendislik yazılımları geliştiriyorum.
+- Şu an **Rocket Up** girişimcilik programındayım.
 
 ---
 
-### 🚀 Ürünler
+### Ürünler
 
-| | Ürün | Ne yapar | Durum |
-|:-:|---|---|:-:|
-| 📑 | **[Tan İhale](https://tanihale.com)** | Kamu ihaleleri için ihale ve hakediş platformu: yaklaşık maliyet, sınır değer tahmini, teknik değer puanlama, hakediş ve fiyat farkı, resmî birim fiyatlarla otomatik karşılaştırma, yurt dışı ihale modülü | ![Canlı](https://img.shields.io/badge/canlı-2ea44f?style=flat-square) |
-| 💳 | **[MasrafTAN](https://masraftan.com)** | Kurumsal masraf ve fiş yönetimi: çoklu şirket, role göre onay akışı, OCR ile fiş okuma, kart ekstresi eşleştirme | ![Play](https://img.shields.io/badge/Google_Play'de-2ea44f?style=flat-square&logo=googleplay&logoColor=white) |
-| 🦺 | **TanTakip** | Şantiye ve taşeron takibi: iş ilerlemesi, revizyon uyarıları, eksik rapor bildirimleri | ![Canlı](https://img.shields.io/badge/canlı-2ea44f?style=flat-square) |
-| 💬 | **Happy New Story** | WhatsApp sohbet geçmişinden kişiye özel yıllık özet çıkaran mobil uygulama | ![App Store](https://img.shields.io/badge/App_Store'da-2ea44f?style=flat-square&logo=apple&logoColor=white) ![Android](https://img.shields.io/badge/Android_kapalı_test-f0ad4e?style=flat-square&logo=android&logoColor=white) |
-| 🗺️ | **TanMaps** | Türkiye yol ağı harita ve çizim uygulaması: karayolu bölge ağlarını KMZ/GeoJSON olarak üretir, hız sınırlarını dikkate alan yol tarifi verir | ![Geliştiriliyor](https://img.shields.io/badge/geliştiriliyor-0366d6?style=flat-square) |
+| Ürün | Ne yapar | Durum |
+|---|---|:-:|
+| **[Tan İhale](https://tanihale.com)** | Kamu ihaleleri için ihale ve hakediş platformu: yaklaşık maliyet, sınır değer tahmini, teknik değer puanlama, hakediş ve fiyat farkı, resmî birim fiyatlarla otomatik karşılaştırma, yurt dışı ihale modülü | ![Canlı](https://img.shields.io/badge/canlı-2ea44f?style=flat-square) |
+| **[MasrafTAN](https://masraftan.com)** | Kurumsal masraf ve fiş yönetimi: çoklu şirket, role göre onay akışı, OCR ile fiş okuma, kart ekstresi eşleştirme | ![Play](https://img.shields.io/badge/Google_Play'de-2ea44f?style=flat-square&logo=googleplay&logoColor=white) |
+| **TanTakip** | Şantiye ve taşeron takibi: iş ilerlemesi, revizyon uyarıları, eksik rapor bildirimleri | ![Canlı](https://img.shields.io/badge/canlı-2ea44f?style=flat-square) |
+| **Happy New Story** | WhatsApp sohbet geçmişinden kişiye özel yıllık özet çıkaran mobil uygulama | ![App Store](https://img.shields.io/badge/App_Store'da-2ea44f?style=flat-square&logo=apple&logoColor=white) ![Android](https://img.shields.io/badge/Android_kapalı_test-f0ad4e?style=flat-square&logo=android&logoColor=white) |
+| **TanMaps** | Türkiye yol ağı harita ve çizim uygulaması: karayolu bölge ağlarını KMZ/GeoJSON olarak üretir, hız sınırlarını dikkate alan yol tarifi verir | ![Geliştiriliyor](https://img.shields.io/badge/geliştiriliyor-0366d6?style=flat-square) |
 
 <sub>Ürünlerin kaynak kodu kapalıdır. Demo için bana ulaşabilirsiniz.</sub>
 
 ---
 
-### 🧪 Mühendislik araçları ve Ar-Ge
+### Mühendislik araçları ve Ar-Ge
 
-| | Proje | Açıklama |
-|:-:|---|---|
-| 🎲 | **İhale eşik simülatörü** | Teklif dağılımlarını Monte Carlo yöntemiyle simüle edip sınır değer aralığını tahmin eder (İtalya pilot pazarında test edildi) |
-| 📄 | **Resmî birim fiyat ayrıştırıcı** | KGM birim fiyat PDF'lerini sütun konumuyla okuyup veritabanına aktarır |
-| 🛰️ | **[PDF metraj → Google Earth](https://github.com/Trickasion/TESSERACT-OCR-GOOGLE-EARTH)** | Uygulama çizimlerindeki koordinat tablolarını OCR ile okuyup KMZ'ye çevirir |
-| 🚧 | **[Yol çizgi kavşak haritası](https://github.com/Trickasion/2-or-more-streets-intersection)** | Saha ekibi için cadde ve sokak kesişimlerini haritada bulan şantiye şefi paneli |
-| ⚖️ | **Bilirkişi raporu asistanı** | Taranmış dosyaları çok motorlu OCR ile okur, hasar tablolarını ayrıştırır ve bilirkişinin kendi rapor şablonlarıyla yerel yapay zekâ üzerinden taslak hazırlar; veriler bilgisayardan çıkmaz |
-| 🔬 | **SEM tane algılayıcı** | Elektron mikroskobu görüntülerinde taneleri görüntü işlemeyle bulup ölçer |
-| 📈 | **Piezorezistif basınç ölçüm arayüzü** | Arduino tabanlı test düzeneği için canlı grafik ve veri kaydı |
-
----
-
-### 📱 Mobil ve kişisel projeler
-
-| | Proje | Açıklama |
-|:-:|---|---|
-| 🇮🇹 | **İtalyanca öğrenme uygulaması** | A1'den C2'ye 151 dersli, açıklamalı mobil dil uygulaması |
-| 🥗 | **Diyet ve spor uygulaması** | Fotoğraftan yemek tanıma, öğün ve uyku takibi yapan mobil uygulama |
-| 🤖 | **Jarvis** | Günlük işleri otomatikleştiren kişisel asistan ve arayüzü |
-| 🎸 | **Müzik analiz programı** | Şarkıları analiz edip tab çıkaran program |
-| 💰 | **[Kişisel finans uygulaması](https://github.com/Trickasion/Financial-managment-app)** | Banka ve yatırım hesaplarını tek yerde izleme |
-| ♟️ | **[Satranç botu](https://github.com/Trickasion/AUTOMATICAL-CHESS-BOT)** | Ekrandaki tahtayı görüntü işlemeyle okuyup kendi Minimax motoruyla hamle önerir |
-| 🏠 | **[FKB Dekorasyon web sitesi](https://github.com/Trickasion/fkb-web)** | Next.js ve Sanity CMS ile kurumsal tanıtım sitesi |
+| Proje | Açıklama |
+|---|---|
+| **İhale eşik simülatörü** | Teklif dağılımlarını Monte Carlo yöntemiyle simüle edip sınır değer aralığını tahmin eder (İtalya pilot pazarında test edildi) |
+| **Resmî birim fiyat ayrıştırıcı** | KGM birim fiyat PDF'lerini sütun konumuyla okuyup veritabanına aktarır |
+| **[PDF metraj → Google Earth](https://github.com/Trickasion/TESSERACT-OCR-GOOGLE-EARTH)** | Uygulama çizimlerindeki koordinat tablolarını OCR ile okuyup KMZ'ye çevirir |
+| **[Yol çizgi kavşak haritası](https://github.com/Trickasion/2-or-more-streets-intersection)** | Saha ekibi için cadde ve sokak kesişimlerini haritada bulan şantiye şefi paneli |
+| **Bilirkişi raporu asistanı** | Taranmış dosyaları çok motorlu OCR ile okur, hasar tablolarını ayrıştırır ve bilirkişinin kendi rapor şablonlarıyla yerel yapay zekâ üzerinden taslak hazırlar; veriler bilgisayardan çıkmaz |
+| **SEM tane algılayıcı** | Elektron mikroskobu görüntülerinde taneleri görüntü işlemeyle bulup ölçer |
+| **Piezorezistif basınç ölçüm arayüzü** | Arduino tabanlı test düzeneği için canlı grafik ve veri kaydı |
 
 ---
 
-### 🛠️ Teknolojiler
+### Mobil ve kişisel projeler
+
+| Proje | Açıklama |
+|---|---|
+| **İtalyanca öğrenme uygulaması** | A1'den C2'ye 151 dersli, açıklamalı mobil dil uygulaması |
+| **Diyet ve spor uygulaması** | Fotoğraftan yemek tanıma, öğün ve uyku takibi yapan mobil uygulama |
+| **Jarvis** | Günlük işleri otomatikleştiren kişisel asistan ve arayüzü |
+| **Müzik analiz programı** | Şarkıları analiz edip tab çıkaran program |
+| **[Kişisel finans uygulaması](https://github.com/Trickasion/Financial-managment-app)** | Banka ve yatırım hesaplarını tek yerde izleme |
+| **[Satranç botu](https://github.com/Trickasion/AUTOMATICAL-CHESS-BOT)** | Ekrandaki tahtayı görüntü işlemeyle okuyup kendi Minimax motoruyla hamle önerir |
+| **[FKB Dekorasyon web sitesi](https://github.com/Trickasion/fkb-web)** | Next.js ve Sanity CMS ile kurumsal tanıtım sitesi |
+
+---
+
+### Teknolojiler
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
