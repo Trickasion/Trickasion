@@ -36,6 +36,19 @@
 
 ---
 
+### Kendi geliştirdiğim motorlar
+
+Ürünlerimin arkasında çalışan, sıfırdan yazdığım çekirdek teknolojiler.
+
+| Motor | Ne yapar |
+|---|---|
+| **OCR motoru** | Birden fazla OCR motorunun okumasını oylayarak birleştirir; taranmış PDF'lerdeki tabloları, kalemle çizilmiş işaretleri ve el yazısı notları yakalar |
+| **Belgelerden Doldur** | İhale ve sözleşme belgelerini okuyup Tan İhale'deki alanları otomatik doldurur |
+| **Gerçek zamanlı ekran algılama** | Ekrandaki metni ve nesneleri milisaniyeler içinde tanır (oyun altyazıları, satranç tahtası) |
+| **Sınır değer tahmin modeli** | Geçmiş ihale verisi ve teklif veren sayısına göre aşırı düşük teklif sınırını tahmin eder |
+
+---
+
 ### Mühendislik araçları ve Ar-Ge
 
 | Proje | Açıklama |
