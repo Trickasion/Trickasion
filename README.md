@@ -40,12 +40,12 @@
 
 Ürünlerimin arkasında çalışan, sıfırdan yazdığım çekirdek teknolojiler.
 
-| Motor | Ne yapar |
-|---|---|
-| **OCR motoru** | Taranmış belgelerdeki metni, tabloları, kalem işaretlerini ve el yazısı notları yüksek doğrulukla okur |
-| **Belgelerden Doldur** | İhale ve sözleşme belgelerini okuyup Tan İhale'deki alanları otomatik doldurur |
-| **Gerçek zamanlı ekran algılama** | Ekrandaki metni ve nesneleri milisaniyeler içinde tanır (oyun altyazıları, satranç tahtası) |
-| **Sınır değer tahmin modeli** | Geçmiş ihale verisi ve teklif veren sayısına göre aşırı düşük teklif sınırını tahmin eder |
+| Motor | Ne yapar | Ölçülen başarı |
+|---|---|---|
+| **OCR motoru** | MasrafTAN'da fişlerden tutar, tarih, KDV ve firma bilgisini okur | Daha önce görmediği **918 fişte**: tutar **%96,2** · tarih **%95,7** · KDV **%95,3** · firma **%91,6** |
+| **Fiş algılama** | Kamerada fişin kenarlarını canlı bulur, kullanıcıyı yönlendirir, fiş sabitlenince otomatik çeker, düzleştirip kırpar; uzun fişleri parça parça çekip birleştirir | **101 gerçek fişin** hepsinde kenarları buldu · ortalama **%96** örtüşme · kare başına **18 ms** |
+| **Belgelerden Doldur** | İhale ve sözleşme belgelerini okuyup Tan İhale'deki pozlarla otomatik eşleştirir | Elle kontrol edilen **254 satırın 252'si** doğru eşleşti |
+| **Sınır değer tahmin modeli** | Geçmiş ihale verisi ve teklif veren sayısına göre aşırı düşük teklif sınırını tahmin eder | |
 
 ---
 
