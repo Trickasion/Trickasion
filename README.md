@@ -30,7 +30,7 @@
 | **[MasrafTAN](https://masraftan.com)** | Kurumsal masraf ve fiş yönetimi: çoklu şirket, role göre onay akışı, OCR ile fiş okuma, kart ekstresi eşleştirme | ![Web](https://img.shields.io/badge/web-2ea44f?style=flat-square) ![Play](https://img.shields.io/badge/Google_Play'de-2ea44f?style=flat-square&logo=googleplay&logoColor=white) ![App Store](https://img.shields.io/badge/App_Store'da-2ea44f?style=flat-square&logo=apple&logoColor=white) |
 | **TanTakip** | Şantiye ve taşeron takibi: iş ilerlemesi, revizyon uyarıları, eksik rapor bildirimleri | ![Canlı](https://img.shields.io/badge/canlı-2ea44f?style=flat-square) |
 | **Happy New Story** | WhatsApp sohbet geçmişinden kişiye özel yıllık özet çıkaran mobil uygulama | ![App Store](https://img.shields.io/badge/App_Store'da-2ea44f?style=flat-square&logo=apple&logoColor=white) ![Android](https://img.shields.io/badge/Android_kapalı_test-f0ad4e?style=flat-square&logo=android&logoColor=white) |
-| **TanMaps** | Türkiye yol ağı harita ve çizim uygulaması: karayolu bölge ağlarını KMZ/GeoJSON olarak üretir, hız sınırlarını dikkate alan yol tarifi verir | ![Geliştiriliyor](https://img.shields.io/badge/geliştiriliyor-0366d6?style=flat-square) |
+| **[TanMaps](https://tanmaps.tanihale.com)** | Türkiye yol ağı harita ve çizim uygulaması: karayolu bölge ağlarını KMZ/GeoJSON olarak üretir, hız sınırlarını dikkate alan yol tarifi verir | ![Geliştiriliyor](https://img.shields.io/badge/geliştiriliyor-0366d6?style=flat-square) |
 
 <sub>Ürünlerin kaynak kodu kapalıdır. Demo için bana ulaşabilirsiniz.</sub>
 
@@ -54,10 +54,10 @@
 
 | Proje | Açıklama |
 |---|---|
-| **İtalyanca öğrenme uygulaması** | A1'den C2'ye 151 dersli, açıklamalı mobil dil uygulaması |
-| **Diyet ve spor uygulaması** | Fotoğraftan yemek tanıma, öğün ve uyku takibi yapan mobil uygulama |
-| **Jarvis** | Günlük işleri otomatikleştiren kişisel asistan ve arayüzü |
-| **Müzik analiz programı** | Şarkıları analiz edip tab çıkaran program |
+| **Andiamo** | A1'den C2'ye 151 dersli İtalyanca öğrenme uygulaması; Türkçe ve İngilizce konu anlatımları, sesli anlatım videoları |
+| **DiyetSpor** | Fotoğraftan yemek tanıyan, öğün, spor ve uyku takibi yapan iOS uygulaması (ana ekran widget'ıyla) |
+| **Jarvis** | Mac'te çalışan, günlük işleri otomatikleştiren yapay zekâ destekli kişisel asistan |
+| **Müzik analiz programı** | Şarkılardan gitar solosunun notalarını yapay zekâyla çıkaran program |
 | **[Kişisel finans uygulaması](https://github.com/Trickasion/Financial-managment-app)** | Banka ve yatırım hesaplarını tek yerde izleme |
 | **[Satranç botu](https://github.com/Trickasion/AUTOMATICAL-CHESS-BOT)** | Ekrandaki tahtayı görüntü işlemeyle okuyup kendi Minimax motoruyla hamle önerir |
 
