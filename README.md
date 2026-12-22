@@ -16,7 +16,7 @@
 ### Hakkımda
 
 - İnşaat mühendisiyim, sahada **şantiye şefliği** yaptım.
-- Yazılıma **14 yaşımda** başladım; sahadan bildiğim işleri yazılıma döküyorum.
+- Yazılıma **lisede** başladım; sahadan bildiğim işleri yazılıma döküyorum.
 - **Tan Yazılım** çatısı altında mühendislik yazılımları geliştiriyorum.
 - Şu an **Rocket Up** girişimcilik programındayım.
 
